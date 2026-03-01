@@ -7,7 +7,7 @@ public class SubscriptionManager {
 
         if (age > 0 && age < 18) {
             discount = 0.20;
-        } else if (age >= 650) {
+        } else if (age >= 65) {
             discount = 0.40;
         }
 
